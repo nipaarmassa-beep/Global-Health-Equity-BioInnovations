@@ -15,3 +15,8 @@ Supported by national research agencies (ARDA and BAAC) and protected by utility
 * **Archimedes 2019 (Russia):** Gold Medal and Special Gold Awards from CIIS Taiwan and the Macao Innovation and Invention Association for *VLM (Veiled Lady Mushroom) Extract*.
 
 We actively welcome international funding collaborations, research partnerships, and commercial licensing opportunities to scale these open-source blueprints, ultimately empowering grassroots economies and bridging healthcare access gaps worldwide.
+## Empowering the Next Decade for Global Impact (2026–2036)
+Our 10-year strategic vision transitions this frontier bio-innovation from a pilot phase into a global infrastructure for health equity and food sovereignty:
+* **By Year 3 (Scalability):** Standardize the Myco-Job's Tears Matrix manufacturing blueprint to fully comply with global Codex/WHO infant food standards, transitioning our pilot facility in Thailand into a regional bio-nutrition hub.
+* **By Year 5 (Global Decentralization):** Establish open-source node networks with NGOs and social enterprises across sub-Saharan Africa and Southeast Asia, enabling local communities to self-manufacture low-cost, climate-resilient therapeutic food (RUTF) using their native grains.
+* **By Year 10 (Systemic Decarbonization):** Eradicate cold-chain dependencies for humanitarian food aid in targeted emerging markets through our Aw ≤ 0.6 stability framework, preventing childhood acute malnutrition for over 1 million infants while actively reducing the carbon footprint of global relief logistics.
